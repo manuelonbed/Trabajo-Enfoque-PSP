@@ -34,7 +34,7 @@ public class Cliente extends Thread {
             if (!enUso.add(vehiculoUsado)) duplicados.incrementAndGet();
 
             System.out.println(nombre + " ... probando vehiculo ... " + vehiculoUsado);
-            Thread.sleep(0);
+            Thread.sleep(300);
             System.out.println(nombre + " ... terminó de probar el vehículo ... " + vehiculoUsado);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
